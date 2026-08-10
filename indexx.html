@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT Megantara Surya Gemilang - Jasa Layanan OB</title>
+    <!-- Tailwind CSS (Desain Otomatis) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- 1. NAVIGATION BAR -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="bg-blue-900 text-white font-black px-3 py-1 rounded-lg text-lg">MSG</span>
+                <h1 class="text-xl font-bold text-blue-900">Megantara Surya Gemilang</h1>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#layanan" class="hover:text-blue-600">Layanan</a>
+                <a href="#monitoring" class="hover:text-blue-600">Live Status OB</a>
+                <a href="#kontak" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Hubungi Kami</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="max-w-6xl mx-auto px-4 py-16 text-center">
+        <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full uppercase">Penyedia Jasa Tenaga Kerja Kebersihan</span>
+        <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mt-4 mb-4">
+            Solusi Layanan Office Boy (OB) Profesional
+        </h2>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto mb-8">
+            PT Megantara Surya Gemilang menghadirkan tenaga kerja terlatih dan disiplin untuk menjaga kebersihan kantor Anda, dilengkapi fitur pemantauan status secara real-time.
+        </p>
+        <a href="#monitoring" class="bg-blue-600 text-white font-semibold px-6 py-3 rounded-xl shadow-lg hover:bg-blue-700">
+            Cek Live Demo Monitoring OB
+        </a>
+    </section>
+
+    <!-- 3. LAYANAN UNGGULAN -->
+    <section id="layanan" class="bg-white py-12 border-t border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-2xl font-bold text-center text-slate-900 mb-8">Layanan Utama Kami</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="p-6 border border-slate-200 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">🧹</div>
+                    <h4 class="text-lg font-bold mb-2">Jasa OB Harian & Kontrak</h4>
+                    <p class="text-slate-600 text-sm">Penanganan kebersihan harian, pengurusan pantry, dan dukungan operasional kantor.</p>
+                </div>
+                <div class="p-6 border border-slate-200 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">✨</div>
+                    <h4 class="text-lg font-bold mb-2">Deep Cleaning Kebersihan</h4>
+                    <p class="text-slate-600 text-sm">Pembersihan berkala untuk area karpet, toilet, kualifikasi kaca, dan disinfeksi.</p>
+                </div>
+                <div class="p-6 border border-slate-200 rounded-2xl shadow-sm">
+                    <div class="text-3xl mb-3">📱</div>
+                    <h4 class="text-lg font-bold mb-2">Real-time Task Monitoring</h4>
+                    <p class="text-slate-600 text-sm">Pemantauan area kerja OB secara langsung oleh manajemen klien melalui sistem web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. DEMO MONITORING REAL-TIME -->
+    <section id="monitoring" class="max-w-4xl mx-auto px-4 py-16">
+        <div class="bg-slate-900 text-white p-6 md:p-8 rounded-3xl shadow-xl">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <h3 class="text-xl font-bold">Status Tugas OB (Real-time Demo)</h3>
+                    <p class="text-xs text-slate-400 mt-1">Pemantauan pengerjaan area kantor secara langsung</p>
+                </div>
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Live Connected
+                </span>
+            </div>
+
+            <!-- Tabel Status -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-slate-800 text-slate-400 text-xs uppercase">
+                        <tr>
+                            <th class="p-3">Nama OB</th>
+                            <th class="p-3">Lokasi / Area</th>
+                            <th class="p-3">Status</th>
+                            <th class="p-3">Waktu</th>
+                        </tr>
+                    </thead>
+                    <tbody id="task-list" class="divide-y divide-slate-800">
+                        <tr>
+                            <td class="p-3 font-medium">Budi Santoso</td>
+                            <td class="p-3 text-slate-300">Ruang Rapat Utama</td>
+                            <td class="p-3"><span class="bg-amber-500/10 text-amber-400 border border-amber-500/20 px-2.5 py-0.5 rounded text-xs">Sedang Diproses</span></td>
+                            <td class="p-3 text-slate-400 text-xs">Baru saja</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 flex justify-between items-center">
+                <span class="text-xs text-slate-400">Klik tombol untuk simulasi data masuk:</span>
+                <button onclick="tambahTugasSimulasi()" class="bg-blue-600 hover:bg-blue-500 text-white text-xs px-4 py-2 rounded-lg font-medium transition">
+                    + Simulasi Update Tugas OB
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-sm text-slate-500">
+        <p>&copy; 2026 PT Megantara Surya Gemilang. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <!-- SCRIPT SIMULASI REALTIME -->
+    <script>
+        function tambahTugasSimulasi() {
+            const list = document.getElementById('task-list');
+            const ob = ['Agus P.', 'Rian S.', 'Dewi K.', 'Eko M.'];
+            const area = ['Pantry Lantai 2', 'Toilet Utama', 'Lobby Depan', 'Ruang Direksi'];
+            
+            const randomOb = ob[Math.floor(Math.random() * ob.length)];
+            const randomArea = area[Math.floor(Math.random() * area.length)];
+            const jam = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+            const row = document.createElement('tr');
+            row.className = "bg-slate-800/50 transition-all duration-300";
+            row.innerHTML = `
+                <td class="p-3 font-medium text-white">${randomOb}</td>
+                <td class="p-3 text-slate-300">${randomArea}</td>
+                <td class="p-3"><span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-0.5 rounded text-xs">Selesai</span></td>
+                <td class="p-3 text-slate-400 text-xs">${jam}</td>
+            `;
+            
+            list.prepend(row);
+        }
+    </script>
+</body>
+</html>
